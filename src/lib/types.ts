@@ -45,6 +45,6 @@ export interface Action {
 }
 
 export interface IContext {
-     state: IState
-     dispatch: Dispatch<Action>
+    state: IState
+    dispatch: Dispatch<Action>
 }
