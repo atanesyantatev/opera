@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "id": "301",
+      "title": "Best of Swan Lake",
+      "date": "July 9, 2025",
+      "time": "18:30–19:30",
+      "type": "ballet",
+      "composer": "P. Tchaikovsky",
+      "cover": "https://cdn.naxos.com/sharedfiles/images/opusarte/asset/covers2d/OABD7256D.jpg"
+    },
+    {
+      "id": "303",
+      "title": "Mary, Queen of Scots",
+      "date": "August–October 2025",
+      "time": "Evenings",
+      "type": "ballet",
+      "composer": "Mikael Karlsson & Michael P. Atkinson",
+      "cover": "https://pbs.twimg.com/media/GybPM0wXIAAeIkq.jpg"
+    },
+    {
+      "id": "58d5",
+      "title": "Swan Lake",
+      "date": "September 9",
+      "time": "18:00",
+      "type": "ballet",
+      "composer": "Pyotr  Tchaikovsky",
+      "cover": "https://deadline.com/wp-content/uploads/2024/09/SL_TEASER_ALT_1_IMAXSTDcNatalia-Voronova.jpg"
+    },
+    {
+      "id": "edd6",
+      "title": "L Traviata",
+      "date": "July 9",
+      "time": "19:00",
+      "type": "opera",
+      "composer": "G. Verdi",
+      "cover": "https://images.fathomevents.com/image/upload/w_1200,dpr_2,f_auto,q_auto/v1745518888/Events/2025/2026/LiveinHD_Apr24_SummerEncoreTicketingAssets_Titles_1000x1480_WEB_Traviata.jpg.jpg"
+    }
+  ]
+}
