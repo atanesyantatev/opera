@@ -25,7 +25,7 @@ export enum FilterTypes {
 
 export interface IState {
     events: IEvent[]
-    filter: FilterTypes.all
+    filter: FilterTypes
     editable: string
 }
 
@@ -48,3 +48,6 @@ export interface IContext {
     state: IState
     dispatch: Dispatch<Action>
 }
+
+
+

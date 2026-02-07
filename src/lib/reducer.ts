@@ -1,6 +1,6 @@
-import { ActionTypes, type Action, type IEvent, type IState } from "./types";
+import { ActionTypes, type Action, type IEvent, type IState, type  FilterTypes } from "./types";
 
-export const reducer = ( state: IState, action: Action) => {
+export const reducer = ( state: IState, action: Action): IState => {
     switch (action.type) {
         case ActionTypes.setEvents:
             return {
@@ -11,7 +11,7 @@ export const reducer = ( state: IState, action: Action) => {
         case ActionTypes.filterEvents:
             return {
                 ...state,
-                filter: action.payload as string
+                filter: action.payload as FilterTypes
             }
 
         case ActionTypes.addEvent:
@@ -37,10 +37,13 @@ export const reducer = ( state: IState, action: Action) => {
         case ActionTypes.deleteEvent:
             return {
                 ...state,
-                events: state.events.filter( e => e.id !== action.payload)
+                events: state.events.filter( e => e.id !== action.payload as string)
             }
 
         default:
             return state;
     }
 }
+
+
+

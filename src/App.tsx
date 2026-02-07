@@ -11,18 +11,17 @@ import { EditEvent } from './components/EditEvent'
 import { getEvents } from './lib/api'
 import { ActionTypes } from './lib/types'
 
+
 function App() {
 
   const [state, dispatch] = useReducer(reducer, initialState);
+
 
   useEffect(() => {
     getEvents(state.filter)
       .then(res => {
         dispatch({ type: ActionTypes.setEvents, payload: res });
-
-
       })
-
   }, [state.filter])
 
 
