@@ -30,7 +30,7 @@ export const AddEvent: React.FC = () => {
 
     const handleAdd: SubmitHandler<Event> = (data) => {
         axios
-            .post("http://localhost:3005/events", data)
+            .post("/events.json", data)
             .then(res => {
                 dispatch({ type: ActionTypes.addEvent, payload: res.data })
                 reset();
